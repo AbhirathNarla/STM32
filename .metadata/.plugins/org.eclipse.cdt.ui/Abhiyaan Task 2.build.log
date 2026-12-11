@@ -1,0 +1,17 @@
+21:44:20 **** Incremental Build of configuration Debug for project Abhiyaan Task 2 ****
+make -j24 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m33 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32H533xx -c -I../Core/Inc -IC:/Users/abhir/STM32Cube/Repository/STM32Cube_FW_H5_V1.5.1/Drivers/STM32H5xx_HAL_Driver/Inc -IC:/Users/abhir/STM32Cube/Repository/STM32Cube_FW_H5_V1.5.1/Drivers/STM32H5xx_HAL_Driver/Inc/Legacy -IC:/Users/abhir/STM32Cube/Repository/STM32Cube_FW_H5_V1.5.1/Drivers/CMSIS/Device/ST/STM32H5xx/Include -IC:/Users/abhir/STM32Cube/Repository/STM32Cube_FW_H5_V1.5.1/Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv5-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "Abhiyaan Task 2.elf" @"objects.list"   -mcpu=cortex-m33 -T"C:\Users\abhir\STM32CubeIDE\workspace_1.19.0\Abhiyaan Task 2\STM32H533RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Abhiyaan Task 2.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv5-sp-d16 -mfloat-abi=hard -mthumb -u _printf_float -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Abhiyaan Task 2.elf
+ 
+arm-none-eabi-size  Abhiyaan\ Task\ 2.elf 
+arm-none-eabi-objdump -h -S Abhiyaan\ Task\ 2.elf  > "Abhiyaan Task 2.list"
+   text	   data	    bss	    dec	    hex	filename
+  54008	    468	   2500	  56976	   de90	Abhiyaan Task 2.elf
+Finished building: default.size.stdout
+ 
+Finished building: Abhiyaan Task 2.list
+ 
+
+21:44:21 Build Finished. 0 errors, 0 warnings. (took 1s.578ms)
+

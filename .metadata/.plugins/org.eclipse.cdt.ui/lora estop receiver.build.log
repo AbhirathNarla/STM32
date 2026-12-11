@@ -1,0 +1,10 @@
+23:59:59 **** Incremental Build of configuration Debug for project lora estop receiver ****
+make -j24 all 
+arm-none-eabi-size  lora\ estop\ receiver.elf 
+   text	   data	    bss	    dec	    hex	filename
+  33680	     92	   2612	  36384	   8e20	lora estop receiver.elf
+Finished building: default.size.stdout
+ 
+
+23:59:59 Build Finished. 0 errors, 0 warnings. (took 373ms)
+

@@ -1,0 +1,10 @@
+00:05:32 **** Incremental Build of configuration Debug for project stm32 oled abhiyaan ****
+make -j24 all 
+arm-none-eabi-size  stm32\ oled\ abhiyaan.elf 
+   text	   data	    bss	    dec	    hex	filename
+  18684	     12	   2684	  21380	   5384	stm32 oled abhiyaan.elf
+Finished building: default.size.stdout
+ 
+
+00:05:32 Build Finished. 0 errors, 0 warnings. (took 395ms)
+

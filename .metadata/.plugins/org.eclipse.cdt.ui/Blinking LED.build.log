@@ -1,0 +1,19 @@
+18:22:13 **** Incremental Build of configuration Debug for project Blinking LED ****
+make -j24 all 
+arm-none-eabi-gcc -o "Blinking LED.elf" @"objects.list"   -mcpu=cortex-m33 -T"C:\Users\abhir\STM32CubeIDE\workspace_1.19.0\Blinking LED\STM32H533RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Blinking LED.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv5-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Blinking LED.elf
+ 
+arm-none-eabi-size  Blinking\ LED.elf 
+arm-none-eabi-objdump -h -S Blinking\ LED.elf  > "Blinking LED.list"
+arm-none-eabi-objcopy  -O ihex Blinking\ LED.elf  "Blinking LED.hex"
+   text	   data	    bss	    dec	    hex	filename
+   7352	     12	   1572	   8936	   22e8	Blinking LED.elf
+Finished building: default.size.stdout
+ 
+Finished building: Blinking LED.list
+ 
+Finished building: Blinking LED.hex
+ 
+
+18:22:14 Build Finished. 0 errors, 0 warnings. (took 993ms)
+

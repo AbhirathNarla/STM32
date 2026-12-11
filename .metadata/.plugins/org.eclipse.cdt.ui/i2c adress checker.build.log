@@ -1,0 +1,10 @@
+23:53:41 **** Incremental Build of configuration Debug for project i2c adress checker ****
+make -j24 all 
+arm-none-eabi-size  i2c\ adress\ checker.elf 
+   text	   data	    bss	    dec	    hex	filename
+  14988	     12	   1652	  16652	   410c	i2c adress checker.elf
+Finished building: default.size.stdout
+ 
+
+23:53:42 Build Finished. 0 errors, 0 warnings. (took 395ms)
+

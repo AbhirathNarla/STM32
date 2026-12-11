@@ -1,0 +1,16 @@
+../Core/Src/main.c:90:5:_write	1
+../Core/Src/main.c:94:6:motor_controller_lockedantiphase	1
+../Core/Src/main.c:100:6:motor_controller_lockedantiphase_1	1
+../Core/Src/main.c:106:6:HAL_UART_RxCpltCallback	15
+../Core/Src/main.c:167:5:main	4
+../Core/Src/main.c:267:6:SystemClock_Config	4
+../Core/Src/main.c:317:13:MX_GPDMA1_Init	1
+../Core/Src/main.c:345:13:MX_ICACHE_Init	3
+../Core/Src/main.c:377:13:MX_TIM1_Init	3
+../Core/Src/main.c:428:13:MX_TIM2_Init	5
+../Core/Src/main.c:481:13:MX_TIM3_Init	3
+../Core/Src/main.c:530:13:MX_TIM6_Init	3
+../Core/Src/main.c:568:13:MX_USART2_UART_Init	5
+../Core/Src/main.c:616:13:MX_GPIO_Init	1
+../Core/Src/main.c:632:6:HAL_TIM_PeriodElapsedCallback	2
+../Core/Src/main.c:644:6:Error_Handler	1

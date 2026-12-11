@@ -1,0 +1,16 @@
+connections/org.eclipse.remote.serial.core.connectionType/hello/serial.baudRate=11
+connections/org.eclipse.remote.serial.core.connectionType/hello/serial.byteSize=3
+connections/org.eclipse.remote.serial.core.connectionType/hello/serial.parity=0
+connections/org.eclipse.remote.serial.core.connectionType/hello/serial.portName=COM8
+connections/org.eclipse.remote.serial.core.connectionType/hello/serial.stopBits=0
+connections/org.eclipse.remote.serial.core.connectionType/hello1/serial.baudRate=11
+connections/org.eclipse.remote.serial.core.connectionType/hello1/serial.byteSize=3
+connections/org.eclipse.remote.serial.core.connectionType/hello1/serial.parity=0
+connections/org.eclipse.remote.serial.core.connectionType/hello1/serial.portName=COM8
+connections/org.eclipse.remote.serial.core.connectionType/hello1/serial.stopBits=0
+connections/org.eclipse.remote.serial.core.connectionType/stm32_serial/serial.baudRate=11
+connections/org.eclipse.remote.serial.core.connectionType/stm32_serial/serial.byteSize=3
+connections/org.eclipse.remote.serial.core.connectionType/stm32_serial/serial.parity=0
+connections/org.eclipse.remote.serial.core.connectionType/stm32_serial/serial.portName=COM8
+connections/org.eclipse.remote.serial.core.connectionType/stm32_serial/serial.stopBits=0
+eclipse.preferences.version=1

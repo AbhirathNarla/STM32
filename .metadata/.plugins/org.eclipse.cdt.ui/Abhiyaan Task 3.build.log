@@ -1,0 +1,10 @@
+21:36:32 **** Incremental Build of configuration Debug for project Abhiyaan Task 3 ****
+make -j24 all 
+arm-none-eabi-size  Abhiyaan\ Task\ 3.elf 
+   text	   data	    bss	    dec	    hex	filename
+  49784	    468	   2572	  52824	   ce58	Abhiyaan Task 3.elf
+Finished building: default.size.stdout
+ 
+
+21:36:33 Build Finished. 0 errors, 0 warnings. (took 498ms)
+

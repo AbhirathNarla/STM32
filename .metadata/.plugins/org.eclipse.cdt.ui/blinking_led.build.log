@@ -1,0 +1,19 @@
+19:27:34 **** Incremental Build of configuration Debug for project blinking_led ****
+make -j24 all 
+arm-none-eabi-gcc -o "blinking_led.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\abhir\STM32CubeIDE\workspace_1.19.0\blinking_led\STM32F401CBUX_FLASH.ld" --specs=nosys.specs -Wl,-Map="blinking_led.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: blinking_led.elf
+ 
+arm-none-eabi-size  blinking_led.elf 
+arm-none-eabi-objdump -h -S blinking_led.elf  > "blinking_led.list"
+   text	   data	    bss	    dec	    hex	filename
+   5792	     12	   1572	   7376	   1cd0	blinking_led.elf
+arm-none-eabi-objcopy  -O ihex blinking_led.elf  "blinking_led.hex"
+Finished building: default.size.stdout
+ 
+Finished building: blinking_led.list
+ 
+Finished building: blinking_led.hex
+ 
+
+19:27:34 Build Finished. 0 errors, 0 warnings. (took 593ms)
+

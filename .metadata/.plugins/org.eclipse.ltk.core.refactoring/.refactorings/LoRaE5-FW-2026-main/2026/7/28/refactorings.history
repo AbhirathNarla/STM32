@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;LoRaE5-FW-2026-main/contactor_lora_blinky.ioc&apos; to &apos;LoRaE5-FW-2026-main.ioc&apos;" description="Rename resource &apos;contactor_lora_blinky.ioc&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="contactor_lora_blinky.ioc" name="LoRaE5-FW-2026-main.ioc" stamp="1783672061494" updateReferences="true"/>
+</session>

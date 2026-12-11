@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;traffic lights/blinking_led.ioc&apos; to &apos;traffic lights.ioc&apos;" description="Rename resource &apos;blinking_led.ioc&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="blinking_led.ioc" name="traffic lights.ioc" stamp="1775225054886" updateReferences="true"/>
+</session>
